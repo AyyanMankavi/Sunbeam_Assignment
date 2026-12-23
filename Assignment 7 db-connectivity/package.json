@@ -1,0 +1,8 @@
+{
+  "name": "assignment-7-db-connectivity",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {"node": ">=24"},
+  "scripts": {"start": "node demo.js", "test": "node demo.js"},
+  "dependencies": {"mysql2": "^3.14.0"}
+}
